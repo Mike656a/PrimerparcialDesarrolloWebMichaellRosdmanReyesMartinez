@@ -16,6 +16,7 @@ function DepartmentCard({ department, onSelect, onDelete, style }: DepartmentCar
     <div
       onClick={() => onSelect?.(department)}
       style={{
+        position: 'relative',
         border: '1px solid #e2e8f0',
         borderRadius: 8,
         padding: 16,
@@ -33,18 +34,18 @@ function DepartmentCard({ department, onSelect, onDelete, style }: DepartmentCar
         title="Eliminar departamento"
         style={{
           position: 'absolute',
-          right: 12,
-          marginTop: -8,
+          top: '-10px',
+          right: '-10px',
           zIndex: 1,
-          width: 28,
-          height: 28,
+          width: '24px',
+          height: '24px',
           borderRadius: '50%',
           border: '2px solid white',
           background: '#ef4444',
           color: 'white',
           cursor: 'pointer',
-          fontSize: 14,
-          lineHeight: '22px',
+          fontSize: '14px',
+          lineHeight: '20px',
           boxShadow: '0 1px 3px rgba(0,0,0,0.25)'
         }}
       >

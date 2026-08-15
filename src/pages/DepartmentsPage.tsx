@@ -74,9 +74,10 @@ function DepartmentsPage() {
   }, [nombre, encargado, cantidadEmpleados, presupuesto, ubicacion, estado]);
 
   const formFieldStyle = {
-    padding: '8px 12px', border: '1px solid #cbd5e1', borderRadius: '6px', fontSize: '14px', color: '#1e293b', background: 'white', width: '100%', boxSizing: 'border-box' as const,
+    padding: '8px 12px', border: '1px solid #cbd5e1',
+    borderRadius: '6px', fontSize: '14px', color: '#1e293b', background: 'white', width: '100%',
+    boxSizing: 'border-box' as const,
   };
-
   return (
     <div style={{ padding: '24px' }}>
       <div style={{ marginBottom: '24px', display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
